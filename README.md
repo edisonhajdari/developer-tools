@@ -5,8 +5,11 @@ A containerized Node.js application for an internal developer tools landing page
 ## Features
 
 - Public landing page showing links configured in MongoDB (no hardcoded links).
+  <img width="2898" height="1380" alt="image" src="https://github.com/user-attachments/assets/0c8c6c7b-e5a2-4e91-8608-774b2ab75877" />
 - Admin authentication (username/password).
+  <img width="1446" height="710" alt="image" src="https://github.com/user-attachments/assets/e0d5306a-3198-4807-a005-98894399df88" />
 - Admin CRUD for links.
+  <img width="2902" height="1464" alt="image" src="https://github.com/user-attachments/assets/2ee87130-38d3-4544-b87c-51aa4f3378f8" />
 - Icon support:
   - visual icon picker with selectable icon names
   - upload custom icon image (max 1MB, optional endpoint still available)
