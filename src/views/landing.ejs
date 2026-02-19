@@ -1,0 +1,33 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title><%= title %></title>
+  <link rel="stylesheet" href="/public/css/styles.css" />
+</head>
+<body>
+  <nav class="app-nav">
+    <div class="nav-inner">
+      <div class="brand">Internal Workspace</div>
+      <a class="nav-link" href="/admin">Admin Login</a>
+    </div>
+  </nav>
+
+  <main class="page landing-page">
+    <header class="page-header">
+      <h1>Developer Tools Dashboard</h1>
+      <p>Operational access hub for platform, observability, deployment, and support tooling.</p>
+    </header>
+
+    <section class="search-panel">
+      <input id="search-input" type="search" placeholder="Search tools..." />
+    </section>
+
+    <section id="tools-grid" class="tools-grid"></section>
+    <p id="empty-state" class="empty hidden">No links configured yet.</p>
+  </main>
+
+  <script src="/public/js/landing.js"></script>
+</body>
+</html>
