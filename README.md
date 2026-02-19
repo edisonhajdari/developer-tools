@@ -13,6 +13,7 @@ A containerized Node.js application for an internal developer tools landing page
 - Icon support:
   - visual icon picker with selectable icon names
   - upload custom icon image (max 1MB, optional endpoint still available)
+  <img width="1447" height="734" alt="image" src="https://github.com/user-attachments/assets/0cc5603e-9e5e-4815-b81e-27103a501b52" />
 - Extensible link model attributes (`title`, `icon`, `description`, `category`, `metadata`, etc.).
 - Docker and Kubernetes deployment configuration.
 - GitHub Actions CI pipeline.
